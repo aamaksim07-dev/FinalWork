@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <locale.h>
 
-int a, b, c, d, e;
+int a, b, c, d, e; //переменные
 int y;
 int temp1;   // для c * d
 int temp2;   // для (c * d) / e
